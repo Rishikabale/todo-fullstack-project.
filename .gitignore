@@ -1,0 +1,11 @@
+# Ignore node_modules in all sub-folders
+**/node_modules
+
+# Ignore .env file in the backend
+todo-backend/.env
+
+# Ignore build outputs
+**/dist
+
+# Ignore Vite's dev cache
+todo-frontend/.vite/
